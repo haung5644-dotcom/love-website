@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Love Me? ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <div id="quiz-stage" class="box active">
+        <div class="avatar">
+            <img src="cp.png" alt="Cute Couple">
+        </div>
+
+        <h2>ပြန်ချစ်ပါလားဟင်? 💗</h2>
+        <p>တစ်ခုခုတော့ ဖြေပေးနော် 🥺</p>
+
+        <div class="btn-group">
+            <button class="btn" onclick="showError('error1')">
+                မချစ်ဘူး 😒
+            </button>
+
+            <button class="btn yes" onclick="nextStage('love-stage')">
+                ချစ်တယ် ❤️
+            </button>
+
+            <button class="btn" onclick="showError('error2')">
+                စဉ်းစားဦးမယ် 🤔
+            </button>
+        </div>
+    </div>
+
+    <div id="error1" class="modal">
+        <div class="modal-content">
+            <h2>ဟင်... 😭</h2>
+            <p>​အောင်သူထက်​သေဆုံး...👻။</p>
+            <button class="btn" onclick="closeModal('error1')">
+                ပြန်ဖြေမယ် ❤️
+            </button>
+        </div>
+    </div>
+
+    <div id="error2" class="modal">
+        <div class="modal-content">
+            <h2>စဉ်းစားဦးမလို့လားဗျာ 🥺</h2>
+            <p>websiteထဲမှာနှိပ်တာ ကိုယ်မသိရဘူး ချစ်တယ်​လေးလည်းနှိပ်ရပါတယ်</p>
+            <button class="btn" onclick="closeModal('error2')">
+                ပြန်ဖြေမယ် 💗
+            </button>
+        </div>
+    </div>
+
+    <div id="love-stage" class="box">
+        <div class="avatar">🥰❤️</div>
+        <h2>တကယ်ကြီးလား! 💕</h2>
+        <p>ပျော်လိုက်တာကွာ...</p>
+        <p>ဒီနေ့က ကိုယ့်အတွက် အပျော်ဆုံးနေ့လေးပဲ။</p>
+
+        <button class="btn yes" onclick="nextStage('final-stage')">
+            ဟီးးး ​​အတည်ပြန်​​တောင်းပါ့မယ် 💌
+        </button>
+    </div>
+
+    <div id="final-stage" class="box">
+    <h2 class="title">To My Favorite Person 💗</h2>
+
+    <div class="photo-frame">
+        <img src="couple.png" alt="Our Memory">
+    </div>
+
+    <p class="love-letter">
+        မင်းကို အမြဲတမ်း ချစ်နေမှာပါ။
+        ကိုယ့်ရဲ့အချစ်ကို ပြန်လက်ခံပေးမလားဟင်? 🥺❤️
+    </p>
+
+    <div class="btn-group">
+        <button class="btn yes" onclick="sendAnswer('ပြန်ချစ်တယ် ❤️')">
+            ပြန်ချစ်တယ် ❤️
+        </button>
+
+        <button class="btn" onclick="sendAnswer('မချစ်ဘူး 💔')">
+            မချစ်ဘူး 💔
+        </button>
+    </div>
+
+    <p id="answer-message"></p>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

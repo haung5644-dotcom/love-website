@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe0ec, #ffc2d8, #ffeff5);
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.box {
+    display: none;
+    width: 100%;
+    max-width: 390px;
+    padding: 30px 22px;
+    text-align: center;
+    background: rgba(255,255,255,0.9);
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(255, 80, 130, 0.2);
+    animation: appear 0.6s ease;
+    z-index: 2;
+}
+
+.box.active {
+    display: block;
+}
+
+.avatar {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.avatar img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+h2 {
+    color: #e84378;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 30px;
+    background: #ffe0ec;
+    color: #d6336c;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #ffb3cc;
+}
+
+.btn.yes {
+    background: #ff4d88;
+    color: white;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 320px;
+}
+
+.photo-frame {
+    padding: 8px;
+    background: #ffb3cc;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.photo-frame img {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}
+
+.love-letter {
+    color: #d6336c;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp 6s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
